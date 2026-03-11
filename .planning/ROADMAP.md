@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   4. Navigating between at least two routes (e.g., Home and Projects) works correctly in the deployed Power Apps environment without 404 on reload
 **Plans:** 2 plans
 Plans:
-- [ ] 01-01-PLAN.md — Project config, types, DataverseService with typed CRUD
+- [x] 01-01-PLAN.md — Project config, types, DataverseService with typed CRUD
 - [ ] 01-02-PLAN.md — App shell, HashRouter routing, user role detection, pages
 
 ### Phase 2: Core Data Entry
@@ -84,7 +84,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Planning complete | - |
+| 1. Foundation | 1/2 | In progress | - |
 | 2. Core Data Entry | 0/TBD | Not started | - |
 | 3. Timesheets + Approval Workflow | 0/TBD | Not started | - |
 | 4. Dashboard + Reporting | 0/TBD | Not started | - |

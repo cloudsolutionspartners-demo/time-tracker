@@ -10,27 +10,27 @@ See: .planning/PROJECT.md (updated 2026-03-12)
 ## Current Position
 
 Phase: 1 of 5 (Foundation)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-03-12 — Roadmap created, requirements mapped to 5 phases
+Plan: 1 of TBD in current phase
+Status: In progress
+Last activity: 2026-03-12 — Plan 01-01 complete (DataverseService + foundation)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 5%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: —
-- Total execution time: 0 hours
+- Total plans completed: 1
+- Average duration: 4 min
+- Total execution time: ~0.07 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 01-foundation | 1 | 4 min | 4 min |
 
 **Recent Trend:**
-- Last 5 plans: —
+- Last 5 plans: 01-01 (4 min)
 - Trend: —
 
 *Updated after each plan completion*
@@ -47,6 +47,9 @@ Recent decisions affecting current work:
 - [Phase 1]: Verify Dataverse publisher prefix (e.g., cr_) in environment before writing any schema constants — cannot determine from code
 - [Phase 1]: raw fetch() through DataverseService.ts is the chosen data access path (per CLAUDE.md) — not the @microsoft/power-apps SDK generated services
 - [Phase 1]: Deployment smoke test (one real Dataverse read call deployed) is the critical Phase 1 validation — do not skip
+- [01-01]: PUBLISHER_PREFIX set to 'cr' placeholder — must verify actual prefix in maker portal before schema creation
+- [01-01]: vitest.config.ts kept separate from vite.config.ts — test environment (jsdom) must not bleed into production build
+- [01-01]: Use 'import type' for all type-only imports — TypeScript verbatimModuleSyntax is enabled in this project
 
 ### Pending Todos
 
@@ -61,5 +64,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-12
-Stopped at: Roadmap created — 25/25 v1 requirements mapped across 5 phases. Ready to plan Phase 1.
+Stopped at: Completed 01-01-PLAN.md — Vite config, DataverseService, types, test infra all set up.
 Resume file: None

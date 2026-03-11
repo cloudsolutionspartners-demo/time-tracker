@@ -9,8 +9,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Foundation
 
-- [ ] **FNDN-01**: Dataverse tables designed and created (Projects, Time Entries, Timesheets)
-- [ ] **FNDN-02**: DataverseService provides typed CRUD operations for all tables
+- [x] **FNDN-01**: Dataverse tables designed and created (Projects, Time Entries, Timesheets)
+- [x] **FNDN-02**: DataverseService provides typed CRUD operations for all tables
 - [ ] **FNDN-03**: App detects current user role (employee vs admin) from Dataverse
 - [ ] **FNDN-04**: HashRouter navigation with `base: './'` for Power Apps deployment
 
@@ -89,8 +89,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FNDN-01 | Phase 1 | Pending |
-| FNDN-02 | Phase 1 | Pending |
+| FNDN-01 | Phase 1 | Complete (01-01) |
+| FNDN-02 | Phase 1 | Complete (01-01) |
 | FNDN-03 | Phase 1 | Pending |
 | FNDN-04 | Phase 1 | Pending |
 | PROJ-01 | Phase 2 | Pending |
@@ -122,4 +122,4 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 ---
 *Requirements defined: 2026-03-12*
-*Last updated: 2026-03-12 — traceability complete after roadmap creation*
+*Last updated: 2026-03-12 — FNDN-01, FNDN-02 marked complete after 01-01 execution*

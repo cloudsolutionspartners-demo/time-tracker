@@ -29,7 +29,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. The app makes one real Dataverse read call on mount and the result appears in the UI — proving auth, base path, and schema naming all work together
   3. The current user's role (Employee or Admin) is displayed on screen, fetched from Dataverse — not hardcoded
   4. Navigating between at least two routes (e.g., Home and Projects) works correctly in the deployed Power Apps environment without 404 on reload
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Project config, types, DataverseService with typed CRUD
+- [ ] 01-02-PLAN.md — App shell, HashRouter routing, user role detection, pages
 
 ### Phase 2: Core Data Entry
 **Goal**: Users can create and manage projects, and log time against them via a persistent start/stop timer or a manual entry form — covering every data input path in the app.
@@ -81,7 +84,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/2 | Planning complete | - |
 | 2. Core Data Entry | 0/TBD | Not started | - |
 | 3. Timesheets + Approval Workflow | 0/TBD | Not started | - |
 | 4. Dashboard + Reporting | 0/TBD | Not started | - |

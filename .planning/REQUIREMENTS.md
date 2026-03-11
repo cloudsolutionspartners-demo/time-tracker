@@ -11,8 +11,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [x] **FNDN-01**: Dataverse tables designed and created (Projects, Time Entries, Timesheets)
 - [x] **FNDN-02**: DataverseService provides typed CRUD operations for all tables
-- [ ] **FNDN-03**: App detects current user role (employee vs admin) from Dataverse
-- [ ] **FNDN-04**: HashRouter navigation with `base: './'` for Power Apps deployment
+- [x] **FNDN-03**: App detects current user role (employee vs admin) from Dataverse
+- [x] **FNDN-04**: HashRouter navigation with `base: './'` for Power Apps deployment
 
 ### Projects
 
@@ -91,8 +91,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 |-------------|-------|--------|
 | FNDN-01 | Phase 1 | Complete (01-01) |
 | FNDN-02 | Phase 1 | Complete (01-01) |
-| FNDN-03 | Phase 1 | Pending |
-| FNDN-04 | Phase 1 | Pending |
+| FNDN-03 | Phase 1 | Complete |
+| FNDN-04 | Phase 1 | Complete |
 | PROJ-01 | Phase 2 | Pending |
 | PROJ-02 | Phase 2 | Pending |
 | PROJ-03 | Phase 2 | Pending |

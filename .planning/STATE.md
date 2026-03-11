@@ -1,3 +1,19 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+status: executing
+stopped_at: "Completed 01-02-PLAN.md tasks 1-2; awaiting checkpoint:human-verify (Task 3)"
+last_updated: "2026-03-11T23:40:32.109Z"
+last_activity: 2026-03-12 — Plan 01-01 complete (DataverseService + foundation)
+progress:
+  total_phases: 5
+  completed_phases: 1
+  total_plans: 2
+  completed_plans: 2
+  percent: 100
+---
+
 # Project State
 
 ## Project Reference
@@ -14,7 +30,7 @@ Plan: 1 of TBD in current phase
 Status: In progress
 Last activity: 2026-03-12 — Plan 01-01 complete (DataverseService + foundation)
 
-Progress: [█░░░░░░░░░] 5%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -34,6 +50,7 @@ Progress: [█░░░░░░░░░] 5%
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 01-foundation P02 | 2 | 2 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -50,6 +67,8 @@ Recent decisions affecting current work:
 - [01-01]: PUBLISHER_PREFIX set to 'cr' placeholder — must verify actual prefix in maker portal before schema creation
 - [01-01]: vitest.config.ts kept separate from vite.config.ts — test environment (jsdom) must not bleed into production build
 - [01-01]: Use 'import type' for all type-only imports — TypeScript verbatimModuleSyntax is enabled in this project
+- [Phase 01-02]: useCurrentUser hook uses AbortController + cancelled flag for StrictMode-safe async cleanup
+- [Phase 01-02]: AppShell owns the useCurrentUser fetch at layout level — all child routes share one user identity without prop-drilling
 
 ### Pending Todos
 
@@ -63,6 +82,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12
-Stopped at: Completed 01-01-PLAN.md — Vite config, DataverseService, types, test infra all set up.
+Last session: 2026-03-11T23:40:32.106Z
+Stopped at: Completed 01-02-PLAN.md tasks 1-2; awaiting checkpoint:human-verify (Task 3)
 Resume file: None

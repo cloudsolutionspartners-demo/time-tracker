@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans:** 2/2 plans complete
 Plans:
 - [x] 01-01-PLAN.md — Project config, types, DataverseService with typed CRUD
-- [ ] 01-02-PLAN.md — App shell, HashRouter routing, user role detection, pages
+- [x] 01-02-PLAN.md — App shell, HashRouter routing, user role detection, pages
 
 ### Phase 2: Core Data Entry
 **Goal**: Users can create and manage projects, and log time against them via a persistent start/stop timer or a manual entry form — covering every data input path in the app.

@@ -1,8 +1,7 @@
-import {
+import type {
   ODataCollection,
   Project,
   TimeEntry,
-  Timesheet,
   WhoAmIResponse,
   SystemUserWithRoles,
 } from '../types/DataverseTypes'

@@ -40,12 +40,14 @@ const ADMIN_OWN_TIMESHEET: Timesheet = {
 }
 
 describe('ApprovalQueue', () => {
-  let onApprove: ReturnType<typeof vi.fn>
-  let onReject: ReturnType<typeof vi.fn>
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let onApprove: (id: string) => Promise<void>
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let onReject: (id: string, reason: string) => Promise<void>
 
   beforeEach(() => {
-    onApprove = vi.fn().mockResolvedValue(undefined)
-    onReject = vi.fn().mockResolvedValue(undefined)
+    onApprove = vi.fn().mockResolvedValue(undefined) as unknown as (id: string) => Promise<void>
+    onReject = vi.fn().mockResolvedValue(undefined) as unknown as (id: string, reason: string) => Promise<void>
   })
 
   it('renders list of submitted timesheets with week ranges', () => {

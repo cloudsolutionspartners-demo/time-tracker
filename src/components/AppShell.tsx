@@ -13,6 +13,8 @@ export function AppShell() {
           <Link to="/">Home</Link>
           <Link to="/time">Time</Link>
           <Link to="/projects">Projects</Link>
+          <Link to="/timesheets">Timesheets</Link>
+          {user?.role === 'admin' && <Link to="/approvals">Approvals</Link>}
         </nav>
         <div className="app-user">
           {loading && <span className="user-loading">Loading...</span>}

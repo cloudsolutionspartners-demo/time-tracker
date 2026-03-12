@@ -86,7 +86,10 @@ Plans:
 **Success Criteria** (what must be TRUE):
   1. Employee can trigger a PDF export of their own timesheet for a chosen period and a valid, readable PDF file downloads to their browser
   2. Admin can select any employee and export that employee's timesheet as a PDF — the export is scoped to the selected employee and period
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 05-01-PLAN.md — Install jspdf + autotable, exportPdf utility, Export PDF button on TimesheetPage
+- [ ] 05-02-PLAN.md — Admin ExportPage with employee selector, /export route and nav link
 
 ## Progress
 
@@ -99,4 +102,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | 2. Core Data Entry | 3/3 | In Progress|  |
 | 3. Timesheets + Approval Workflow | 1/3 | In Progress|  |
 | 4. Dashboard + Reporting | 1/2 | In Progress|  |
-| 5. Exports | 0/TBD | Not started | - |
+| 5. Exports | 0/2 | Not started | - |

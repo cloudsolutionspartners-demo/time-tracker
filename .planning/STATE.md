@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: verifying
-stopped_at: Completed 05-01-PLAN.md (exportPdf utility, Export PDF button on TimesheetPage — 158 tests)
-last_updated: "2026-03-12T15:23:29.600Z"
+stopped_at: Completed 05-02-PLAN.md (ExportPage, /export route, admin nav link — 163 tests)
+last_updated: "2026-03-12T15:27:46.797Z"
 last_activity: 2026-03-12 — Plan 02-03 complete (TimerWidget, TimeEntryForm, TimeEntryPage — 74 tests, human verified)
 progress:
   total_phases: 5
-  completed_phases: 4
+  completed_phases: 5
   total_plans: 12
-  completed_plans: 11
+  completed_plans: 12
   percent: 100
 ---
 
@@ -60,6 +60,7 @@ Progress: [██████████] 100%
 | Phase 04-dashboard-reporting P01 | 8min | 2 tasks | 9 files |
 | Phase 04-dashboard-reporting P02 | 2min | 2 tasks | 4 files |
 | Phase 05-exports P01 | 5min | 2 tasks | 8 files |
+| Phase 05-exports P02 | 8 | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -97,6 +98,8 @@ Recent decisions affecting current work:
 - [Phase 04-dashboard-reporting]: Admin team overview aggregates by ownerId as label — no extra user lookup query for v1
 - [Phase 05-exports]: jspdf-autotable v5 d.ts incorrectly declares autoTable returns void — cast to { finalY: number } at call site
 - [Phase 05-exports]: Vitest constructor mock: use vi.fn(function(this){}) with mock.instances[0] — arrow function factory cannot be used as constructor
+- [Phase 05-exports]: ExportPage renders access denied inline (not redirect) — consistent with v1 in-page role gate pattern
+- [Phase 05-exports]: ownerId used as employeeName label in PDF export — no extra user lookup for v1
 
 ### Pending Todos
 
@@ -110,6 +113,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12T15:23:29.597Z
-Stopped at: Completed 05-01-PLAN.md (exportPdf utility, Export PDF button on TimesheetPage — 158 tests)
+Last session: 2026-03-12T15:27:46.793Z
+Stopped at: Completed 05-02-PLAN.md (ExportPage, /export route, admin nav link — 163 tests)
 Resume file: None

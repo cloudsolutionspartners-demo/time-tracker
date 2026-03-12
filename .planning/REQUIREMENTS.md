@@ -48,7 +48,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Export
 
 - [x] **EXPRT-01**: User can export their own timesheet as PDF
-- [ ] **EXPRT-02**: Admin can export any employee's timesheet as PDF
+- [x] **EXPRT-02**: Admin can export any employee's timesheet as PDF
 
 ## v2 Requirements
 
@@ -113,7 +113,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DASH-03 | Phase 4 | Complete |
 | DASH-04 | Phase 4 | Complete |
 | EXPRT-01 | Phase 5 | Complete |
-| EXPRT-02 | Phase 5 | Pending |
+| EXPRT-02 | Phase 5 | Complete |
 
 **Coverage:**
 - v1 requirements: 25 total

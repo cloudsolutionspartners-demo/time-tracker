@@ -16,7 +16,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [ ] **Phase 2: Core Data Entry** - Project CRUD, start/stop timer with Dataverse persistence, manual time entry
 - [ ] **Phase 3: Timesheets + Approval Workflow** - Weekly/monthly grids, employee submit, admin approve/reject
 - [ ] **Phase 4: Dashboard + Reporting** - Per-project, trend, team overview, and billable/non-billable charts
-- [ ] **Phase 5: Exports** - PDF export for employees and admins
+- [x] **Phase 5: Exports** - PDF export for employees and admins (completed 2026-03-12)
 
 ## Phase Details
 
@@ -86,7 +86,7 @@ Plans:
 **Success Criteria** (what must be TRUE):
   1. Employee can trigger a PDF export of their own timesheet for a chosen period and a valid, readable PDF file downloads to their browser
   2. Admin can select any employee and export that employee's timesheet as a PDF — the export is scoped to the selected employee and period
-**Plans:** 1/2 plans executed
+**Plans:** 2/2 plans complete
 Plans:
 - [ ] 05-01-PLAN.md — Install jspdf + autotable, exportPdf utility, Export PDF button on TimesheetPage
 - [ ] 05-02-PLAN.md — Admin ExportPage with employee selector, /export route and nav link
@@ -102,4 +102,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | 2. Core Data Entry | 3/3 | In Progress|  |
 | 3. Timesheets + Approval Workflow | 1/3 | In Progress|  |
 | 4. Dashboard + Reporting | 1/2 | In Progress|  |
-| 5. Exports | 1/2 | In Progress|  |
+| 5. Exports | 2/2 | Complete   | 2026-03-12 |

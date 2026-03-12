@@ -2,6 +2,7 @@ import type {
   ODataCollection,
   Project,
   TimeEntry,
+  Timesheet,
   WhoAmIResponse,
   SystemUserWithRoles,
 } from '../types/DataverseTypes'
@@ -77,6 +78,30 @@ function mapTimeEntryToDataverse(data: Omit<TimeEntry, 'id' | 'createdOn'> | Par
   if ('timerStart' in data && data.timerStart !== undefined) mapped[COLUMNS.timeEntry.timerStart] = data.timerStart
   if ('ownerId' in data && data.ownerId !== undefined) mapped[COLUMNS.timeEntry.ownerId] = data.ownerId
   return mapped
+}
+
+function mapTimesheetToDataverse(data: Omit<Timesheet, 'id' | 'createdOn'> | Partial<Timesheet>): Record<string, unknown> {
+  const mapped: Record<string, unknown> = {}
+  if ('weekStart' in data && data.weekStart !== undefined) mapped[COLUMNS.timesheet.weekStart] = data.weekStart
+  if ('status' in data && data.status !== undefined) mapped[COLUMNS.timesheet.status] = data.status
+  if ('submittedBy' in data && data.submittedBy !== undefined) mapped[COLUMNS.timesheet.submittedBy] = data.submittedBy ?? null
+  if ('approvedBy' in data && data.approvedBy !== undefined) mapped[COLUMNS.timesheet.approvedBy] = data.approvedBy ?? null
+  if ('rejectionReason' in data && data.rejectionReason !== undefined) mapped[COLUMNS.timesheet.rejectionReason] = data.rejectionReason ?? null
+  if ('ownerId' in data && data.ownerId !== undefined) mapped[COLUMNS.timesheet.ownerId] = data.ownerId
+  return mapped
+}
+
+function mapDataverseToTimesheet(raw: Record<string, unknown>): Timesheet {
+  return {
+    id: raw['cr_tt_timesheetsid'] as string ?? raw['id'] as string,
+    weekStart: raw[COLUMNS.timesheet.weekStart] as string,
+    status: (raw[COLUMNS.timesheet.status] as Timesheet['status']) ?? 'Draft',
+    submittedBy: raw[COLUMNS.timesheet.submittedBy] as string | null ?? null,
+    approvedBy: raw[COLUMNS.timesheet.approvedBy] as string | null ?? null,
+    rejectionReason: raw[COLUMNS.timesheet.rejectionReason] as string | null ?? null,
+    ownerId: raw[COLUMNS.timesheet.ownerId] as string,
+    createdOn: raw['createdon'] as string ?? '',
+  }
 }
 
 export const DataverseService = {
@@ -183,6 +208,32 @@ export const DataverseService = {
   async deleteTimeEntry(id: string): Promise<void> {
     await request<void>(`${TABLES.timeEntries}(${id})`, {
       method: 'DELETE',
+    })
+  },
+
+  // Timesheets
+
+  async getTimesheets(filter?: string): Promise<ODataCollection<Timesheet>> {
+    const selectCols = Object.values(COLUMNS.timesheet).join(',')
+    const query = filter
+      ? `${TABLES.timesheets}?$select=${selectCols}&$filter=${filter}`
+      : `${TABLES.timesheets}?$select=${selectCols}`
+    const raw = await request<{ value: Record<string, unknown>[] }>(query, { method: 'GET' })
+    return { value: (raw?.value ?? []).map(mapDataverseToTimesheet) }
+  },
+
+  async createTimesheet(data: Omit<Timesheet, 'id' | 'createdOn'>): Promise<void> {
+    await request<void>(TABLES.timesheets, {
+      method: 'POST',
+      body: JSON.stringify(mapTimesheetToDataverse(data)),
+    })
+  },
+
+  async updateTimesheet(id: string, data: Partial<Timesheet>): Promise<void> {
+    await request<void>(`${TABLES.timesheets}(${id})`, {
+      method: 'PATCH',
+      body: JSON.stringify(mapTimesheetToDataverse(data)),
+      headers: { 'If-Match': '*' },
     })
   },
 

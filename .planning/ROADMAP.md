@@ -44,7 +44,11 @@ Plans:
   3. User can start a timer against a project, close the browser, reopen the app, and see the timer resume from the stored start time with correct elapsed time
   4. User can create a manual time entry with project, date, hours, description, and billable flag, then edit or delete it
   5. The project picker in the time entry form shows only active projects
-**Plans**: TBD
+**Plans:** 3 plans
+Plans:
+- [ ] 02-01-PLAN.md — Utility formatters, useProjects hook, ProjectForm, ProjectsPage
+- [ ] 02-02-PLAN.md — useTimer hook (persistent timer), useTimeEntries hook (manual entry CRUD)
+- [ ] 02-03-PLAN.md — TimerWidget, TimeEntryForm, TimeEntryPage, routing wiring
 
 ### Phase 3: Timesheets + Approval Workflow
 **Goal**: Employees can view their logged time in weekly and monthly grids, submit timesheets for review, and admins can approve or reject submitted timesheets with a reason.
@@ -85,7 +89,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-11 |
-| 2. Core Data Entry | 0/TBD | Not started | - |
+| 2. Core Data Entry | 0/3 | Planning complete | - |
 | 3. Timesheets + Approval Workflow | 0/TBD | Not started | - |
 | 4. Dashboard + Reporting | 0/TBD | Not started | - |
 | 5. Exports | 0/TBD | Not started | - |

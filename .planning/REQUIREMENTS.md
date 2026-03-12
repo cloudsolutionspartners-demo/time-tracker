@@ -16,10 +16,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Projects
 
-- [ ] **PROJ-01**: User can create a new project with name, description, and billable status
-- [ ] **PROJ-02**: User can edit an existing project
-- [ ] **PROJ-03**: User can archive a project (hidden from active list, entries preserved)
-- [ ] **PROJ-04**: User can select from active projects when logging time
+- [x] **PROJ-01**: User can create a new project with name, description, and billable status
+- [x] **PROJ-02**: User can edit an existing project
+- [x] **PROJ-03**: User can archive a project (hidden from active list, entries preserved)
+- [x] **PROJ-04**: User can select from active projects when logging time
 
 ### Time Entry
 
@@ -93,10 +93,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | FNDN-02 | Phase 1 | Complete (01-01) |
 | FNDN-03 | Phase 1 | Complete |
 | FNDN-04 | Phase 1 | Complete |
-| PROJ-01 | Phase 2 | Pending |
-| PROJ-02 | Phase 2 | Pending |
-| PROJ-03 | Phase 2 | Pending |
-| PROJ-04 | Phase 2 | Pending |
+| PROJ-01 | Phase 2 | Complete |
+| PROJ-02 | Phase 2 | Complete |
+| PROJ-03 | Phase 2 | Complete |
+| PROJ-04 | Phase 2 | Complete |
 | TIME-01 | Phase 2 | Pending |
 | TIME-02 | Phase 2 | Pending |
 | TIME-03 | Phase 2 | Pending |

@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: "Completed 01-02-PLAN.md tasks 1-2; awaiting checkpoint:human-verify (Task 3)"
-last_updated: "2026-03-12T00:19:21.604Z"
+stopped_at: "Completed 02-01-PLAN.md (Project management: formatters, useProjects, ProjectForm, ProjectsPage)"
+last_updated: "2026-03-12T00:56:07.471Z"
 last_activity: 2026-03-12 — Plan 01-02 complete (App shell, routing, role detection — checkpoint approved)
 progress:
   total_phases: 5
   completed_phases: 1
-  total_plans: 2
-  completed_plans: 2
+  total_plans: 5
+  completed_plans: 3
   percent: 100
 ---
 
@@ -51,6 +51,7 @@ Progress: [██████████] 100%
 
 *Updated after each plan completion*
 | Phase 01-foundation P02 | 2 | 2 tasks | 8 files |
+| Phase 02-core-data-entry P01 | 6 min | 3 tasks | 10 files |
 
 ## Accumulated Context
 
@@ -69,6 +70,8 @@ Recent decisions affecting current work:
 - [01-01]: Use 'import type' for all type-only imports — TypeScript verbatimModuleSyntax is enabled in this project
 - [Phase 01-02]: useCurrentUser hook uses AbortController + cancelled flag for StrictMode-safe async cleanup
 - [Phase 01-02]: AppShell owns the useCurrentUser fetch at layout level — all child routes share one user identity without prop-drilling
+- [Phase 02-core-data-entry]: ProjectsPage uses inline form reveal not a modal — simpler, avoids dialog accessibility complexity at this scope
+- [Phase 02-core-data-entry]: setupFiles added to vitest.config.ts for @testing-library/jest-dom — required for toBeInTheDocument and toBeDisabled matchers
 
 ### Pending Todos
 
@@ -82,6 +85,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-11T23:40:32.106Z
-Stopped at: Completed 01-02-PLAN.md tasks 1-2; awaiting checkpoint:human-verify (Task 3)
+Last session: 2026-03-12T00:56:07.469Z
+Stopped at: Completed 02-01-PLAN.md (Project management: formatters, useProjects, ProjectForm, ProjectsPage)
 Resume file: None

@@ -6,6 +6,7 @@ import { useProjects } from '../hooks/useProjects'
 import { WeeklyGrid } from '../components/WeeklyGrid'
 import { MonthlyGrid } from '../components/MonthlyGrid'
 import { getWeekStart, toDateString, getWeekDays, formatWeekRange } from '../utils/dateUtils'
+import { exportTimesheetPdf } from '../utils/exportPdf'
 
 type ViewMode = 'weekly' | 'monthly'
 
@@ -46,6 +47,16 @@ export default function TimesheetPage() {
       cancelled = true
     }
   }, [user?.id, view, currentWeekStart, getOrCreateDraft])
+
+  // Export PDF handler
+  function handleExport() {
+    exportTimesheetPdf({
+      entries: view === 'weekly' ? weeklyEntries : monthlyEntries,
+      projects,
+      periodLabel: view === 'weekly' ? formatWeekRange(currentWeekStart) : currentMonth,
+      employeeName: user?.fullName ?? 'Unknown',
+    })
+  }
 
   // Navigation handlers
   function handleWeeklyNavigate(direction: 'prev' | 'next') {
@@ -124,6 +135,10 @@ export default function TimesheetPage() {
             Submit for Approval
           </button>
         )}
+
+        <button className="btn-secondary" onClick={handleExport}>
+          Export PDF
+        </button>
       </div>
 
       {/* Navigation label */}

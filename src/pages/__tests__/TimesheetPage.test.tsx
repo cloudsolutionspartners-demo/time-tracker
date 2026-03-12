@@ -1,10 +1,15 @@
 import { render, screen, fireEvent, waitFor } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import TimesheetPage from '../TimesheetPage'
 
 // Mock hooks
 vi.mock('../../hooks/useCurrentUser', () => ({
   useCurrentUser: vi.fn(),
+}))
+
+vi.mock('../../utils/exportPdf', () => ({
+  exportTimesheetPdf: vi.fn(),
 }))
 
 vi.mock('../../hooks/useTimesheets', () => ({
@@ -23,6 +28,7 @@ import { useCurrentUser } from '../../hooks/useCurrentUser'
 import { useTimesheets } from '../../hooks/useTimesheets'
 import { useTimeEntries } from '../../hooks/useTimeEntries'
 import { useProjects } from '../../hooks/useProjects'
+import { exportTimesheetPdf } from '../../utils/exportPdf'
 import type { Timesheet, TimeEntry, Project, CurrentUser } from '../../types/DataverseTypes'
 
 const MOCK_USER: CurrentUser = {
@@ -209,6 +215,14 @@ describe('TimesheetPage', () => {
     await waitFor(() => {
       expect(mockSubmitTimesheet).toHaveBeenCalledWith(MOCK_DRAFT_TIMESHEET.id)
     })
+  })
+
+  it('calls exportTimesheetPdf when Export PDF button is clicked', async () => {
+    setupMocks()
+    render(<TimesheetPage />)
+    const exportBtn = screen.getByRole('button', { name: /export pdf/i })
+    await userEvent.click(exportBtn)
+    expect(exportTimesheetPdf).toHaveBeenCalledOnce()
   })
 
   it('renders without crashing when user is loading', () => {

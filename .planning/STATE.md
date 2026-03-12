@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: "Completed 02-01-PLAN.md (Project management: formatters, useProjects, ProjectForm, ProjectsPage)"
-last_updated: "2026-03-12T00:56:07.471Z"
-last_activity: 2026-03-12 — Plan 01-02 complete (App shell, routing, role detection — checkpoint approved)
+stopped_at: "Completed 02-02-PLAN.md (useTimer and useTimeEntries hooks)"
+last_updated: "2026-03-12T02:56:00Z"
+last_activity: 2026-03-12 — Plan 02-02 complete (useTimer + useTimeEntries — all 69 tests passing)
 progress:
   total_phases: 5
   completed_phases: 1
   total_plans: 5
-  completed_plans: 3
-  percent: 100
+  completed_plans: 4
+  percent: 80
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-12)
 
 **Core value:** Employees can accurately track and submit time entries per project, and admins can review and approve them — reliably and without friction.
-**Current focus:** Phase 1 — Foundation
+**Current focus:** Phase 2 — Core Data Entry
 
 ## Current Position
 
-Phase: 1 of 5 (Foundation)
-Plan: 1 of TBD in current phase
+Phase: 2 of 5 (Core Data Entry)
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-03-12 — Plan 01-02 complete (App shell, routing, role detection — checkpoint approved)
+Last activity: 2026-03-12 — Plan 02-02 complete (useTimer + useTimeEntries — all 69 tests passing)
 
-Progress: [██████████] 100%
+Progress: [████████░░] 80%
 
 ## Performance Metrics
 
@@ -52,6 +52,7 @@ Progress: [██████████] 100%
 *Updated after each plan completion*
 | Phase 01-foundation P02 | 2 | 2 tasks | 8 files |
 | Phase 02-core-data-entry P01 | 6 min | 3 tasks | 10 files |
+| Phase 02-core-data-entry P02 | 15 min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -72,6 +73,9 @@ Recent decisions affecting current work:
 - [Phase 01-02]: AppShell owns the useCurrentUser fetch at layout level — all child routes share one user identity without prop-drilling
 - [Phase 02-core-data-entry]: ProjectsPage uses inline form reveal not a modal — simpler, avoids dialog accessibility complexity at this scope
 - [Phase 02-core-data-entry]: setupFiles added to vitest.config.ts for @testing-library/jest-dom — required for toBeInTheDocument and toBeDisabled matchers
+- [02-02]: useTimer uses activeEntryRef (useRef) to avoid stale closure in stop() callback — stop() reads latest activeEntry without being in deps array
+- [02-02]: start() checks activeEntryRef first for auto-stop, then Dataverse re-fetch for orphaned timers — handles both in-session and cross-session scenarios
+- [02-02]: useTimeEntries uses _ownerid_value OData convention for lookup filter, not COLUMNS.timeEntry.ownerId (which is the custom column name for PATCH)
 
 ### Pending Todos
 
@@ -85,6 +89,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12T00:56:07.469Z
-Stopped at: Completed 02-01-PLAN.md (Project management: formatters, useProjects, ProjectForm, ProjectsPage)
+Last session: 2026-03-12T02:56:00Z
+Stopped at: Completed 02-02-PLAN.md (useTimer and useTimeEntries hooks)
 Resume file: None

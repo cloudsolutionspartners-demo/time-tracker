@@ -74,7 +74,7 @@ Plans:
   2. Employee dashboard shows a line chart of daily or weekly hours over time, making trends visible
   3. Employee dashboard shows a chart comparing billable vs non-billable hours
   4. Admin dashboard shows a team overview with total hours per employee across all projects for the selected period
-**Plans:** 2 plans
+**Plans:** 1/2 plans executed
 Plans:
 - [ ] 04-01-PLAN.md — Install Recharts, useDashboardData hook with tests, four chart components
 - [ ] 04-02-PLAN.md — DashboardPage with period selector and role gating, /dashboard route and nav
@@ -98,5 +98,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | 1. Foundation | 2/2 | Complete   | 2026-03-11 |
 | 2. Core Data Entry | 3/3 | In Progress|  |
 | 3. Timesheets + Approval Workflow | 1/3 | In Progress|  |
-| 4. Dashboard + Reporting | 0/2 | Not started | - |
+| 4. Dashboard + Reporting | 1/2 | In Progress|  |
 | 5. Exports | 0/TBD | Not started | - |

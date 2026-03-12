@@ -40,10 +40,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Dashboard
 
-- [ ] **DASH-01**: User sees time per project chart (pie/bar)
-- [ ] **DASH-02**: User sees daily/weekly trend line chart
+- [x] **DASH-01**: User sees time per project chart (pie/bar)
+- [x] **DASH-02**: User sees daily/weekly trend line chart
 - [ ] **DASH-03**: Admin sees team overview showing hours across all employees
-- [ ] **DASH-04**: User sees billable vs non-billable split chart
+- [x] **DASH-04**: User sees billable vs non-billable split chart
 
 ### Export
 
@@ -108,10 +108,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | TSHT-03 | Phase 3 | Complete |
 | TSHT-04 | Phase 3 | Complete |
 | TSHT-05 | Phase 3 | Complete |
-| DASH-01 | Phase 4 | Pending |
-| DASH-02 | Phase 4 | Pending |
+| DASH-01 | Phase 4 | Complete |
+| DASH-02 | Phase 4 | Complete |
 | DASH-03 | Phase 4 | Pending |
-| DASH-04 | Phase 4 | Pending |
+| DASH-04 | Phase 4 | Complete |
 | EXPRT-01 | Phase 5 | Pending |
 | EXPRT-02 | Phase 5 | Pending |
 

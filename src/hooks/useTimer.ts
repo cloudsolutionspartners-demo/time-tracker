@@ -3,7 +3,7 @@ import type { CurrentUser, TimeEntry } from '../types/DataverseTypes'
 import { DataverseService } from '../services/DataverseService'
 import { COLUMNS } from '../config/dataverse'
 
-interface UseTimerResult {
+export interface UseTimerResult {
   isRunning: boolean
   elapsedSeconds: number
   activeEntry: TimeEntry | null

@@ -11,6 +11,7 @@ export function AppShell() {
         <span className="app-title">Time Tracker</span>
         <nav className="app-nav">
           <Link to="/">Home</Link>
+          <Link to="/time">Time</Link>
           <Link to="/projects">Projects</Link>
         </nav>
         <div className="app-user">

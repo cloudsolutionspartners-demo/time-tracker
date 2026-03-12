@@ -16,3 +16,12 @@ export function formatElapsed(totalSeconds: number): string {
 export function formatHours(hours: number): string {
   return `${hours.toFixed(2)}h`
 }
+
+/**
+ * Formats a YYYY-MM-DD date string as a short readable date like "Mar 9".
+ */
+export function formatDateShort(dateStr: string): string {
+  const [year, month, day] = dateStr.split('-').map(Number)
+  const date = new Date(year, month - 1, day)
+  return new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric' }).format(date)
+}

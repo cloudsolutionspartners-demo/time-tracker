@@ -7,6 +7,7 @@ import ProjectsPage from './pages/ProjectsPage'
 import TimeEntryPage from './pages/TimeEntryPage'
 import TimesheetPage from './pages/TimesheetPage'
 import ApprovalPage from './pages/ApprovalPage'
+import ExportPage from './pages/ExportPage'
 
 const router = createHashRouter([
   {
@@ -19,6 +20,7 @@ const router = createHashRouter([
       { path: '/projects', element: <ProjectsPage /> },
       { path: '/timesheets', element: <TimesheetPage /> },
       { path: '/approvals', element: <ApprovalPage /> },
+      { path: '/export', element: <ExportPage /> },
     ],
   },
 ])

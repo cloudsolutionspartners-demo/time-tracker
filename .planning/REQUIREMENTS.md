@@ -32,11 +32,11 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Timesheets
 
-- [ ] **TSHT-01**: User can view a weekly timesheet grid showing daily entries with totals
-- [ ] **TSHT-02**: User can view a monthly timesheet grid with totals
-- [ ] **TSHT-03**: User can submit a timesheet for approval
-- [ ] **TSHT-04**: Admin can approve a submitted timesheet
-- [ ] **TSHT-05**: Admin can reject a submitted timesheet with a reason
+- [x] **TSHT-01**: User can view a weekly timesheet grid showing daily entries with totals
+- [x] **TSHT-02**: User can view a monthly timesheet grid with totals
+- [x] **TSHT-03**: User can submit a timesheet for approval
+- [x] **TSHT-04**: Admin can approve a submitted timesheet
+- [x] **TSHT-05**: Admin can reject a submitted timesheet with a reason
 
 ### Dashboard
 
@@ -103,11 +103,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | TIME-04 | Phase 2 | Pending |
 | TIME-05 | Phase 2 | Pending |
 | TIME-06 | Phase 2 | Pending |
-| TSHT-01 | Phase 3 | Pending |
-| TSHT-02 | Phase 3 | Pending |
-| TSHT-03 | Phase 3 | Pending |
-| TSHT-04 | Phase 3 | Pending |
-| TSHT-05 | Phase 3 | Pending |
+| TSHT-01 | Phase 3 | Complete |
+| TSHT-02 | Phase 3 | Complete |
+| TSHT-03 | Phase 3 | Complete |
+| TSHT-04 | Phase 3 | Complete |
+| TSHT-05 | Phase 3 | Complete |
 | DASH-01 | Phase 4 | Pending |
 | DASH-02 | Phase 4 | Pending |
 | DASH-03 | Phase 4 | Pending |

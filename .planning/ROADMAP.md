@@ -59,7 +59,7 @@ Plans:
   2. Employee can navigate to a monthly timesheet view and see totals for each week and the month
   3. Employee can submit a timesheet and its status changes from Draft to Submitted — preventing further edits to covered entries
   4. Admin can open a submitted timesheet, approve it (status becomes Approved), or reject it with a written reason (status becomes Rejected and the employee can see the reason)
-**Plans:** 3 plans
+**Plans:** 1/3 plans executed
 Plans:
 - [ ] 03-01-PLAN.md — Date utilities, DataverseService Timesheet CRUD, useTimesheets hook
 - [ ] 03-02-PLAN.md — WeeklyGrid, MonthlyGrid, TimesheetPage with view toggle and submit
@@ -94,6 +94,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-11 |
 | 2. Core Data Entry | 3/3 | In Progress|  |
-| 3. Timesheets + Approval Workflow | 0/3 | Not started | - |
+| 3. Timesheets + Approval Workflow | 1/3 | In Progress|  |
 | 4. Dashboard + Reporting | 0/TBD | Not started | - |
 | 5. Exports | 0/TBD | Not started | - |

@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: verifying
-stopped_at: All Phase 2 plans complete — awaiting phase verification
-last_updated: "2026-03-12T07:25:33.231Z"
+stopped_at: Completed 03-01-PLAN.md (date utilities, DataverseService Timesheet CRUD, useTimesheets hook)
+last_updated: "2026-03-12T11:26:46.479Z"
 last_activity: 2026-03-12 — Plan 02-03 complete (TimerWidget, TimeEntryForm, TimeEntryPage — 74 tests, human verified)
 progress:
   total_phases: 5
   completed_phases: 2
-  total_plans: 5
-  completed_plans: 5
+  total_plans: 8
+  completed_plans: 6
   percent: 100
 ---
 
@@ -54,6 +54,7 @@ Progress: [██████████] 100%
 | Phase 02-core-data-entry P01 | 6 min | 3 tasks | 10 files |
 | Phase 02-core-data-entry P02 | 15 min | 2 tasks | 4 files |
 | Phase 02-core-data-entry P03 | 30 min | 2 tasks | 10 files |
+| Phase 03-timesheets-approval-workflow P01 | 4 min | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -77,6 +78,9 @@ Recent decisions affecting current work:
 - [02-02]: useTimer uses activeEntryRef (useRef) to avoid stale closure in stop() callback — stop() reads latest activeEntry without being in deps array
 - [02-02]: start() checks activeEntryRef first for auto-stop, then Dataverse re-fetch for orphaned timers — handles both in-session and cross-session scenarios
 - [02-02]: useTimeEntries uses _ownerid_value OData convention for lookup filter, not COLUMNS.timeEntry.ownerId (which is the custom column name for PATCH)
+- [Phase 03-timesheets-approval-workflow]: toDateString uses local date parts not toISOString() — prevents UTC timezone shift
+- [Phase 03-timesheets-approval-workflow]: getOrCreateDraft uses query-first pattern to avoid creating duplicate Draft timesheets
+- [Phase 03-timesheets-approval-workflow]: _ownerid_value OData convention used for useTimesheets owner filter (consistent with useTimeEntries)
 
 ### Pending Todos
 
@@ -90,6 +94,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12T08:50:00Z
-Stopped at: All Phase 2 plans complete — awaiting phase verification
+Last session: 2026-03-12T11:26:46.476Z
+Stopped at: Completed 03-01-PLAN.md (date utilities, DataverseService Timesheet CRUD, useTimesheets hook)
 Resume file: None

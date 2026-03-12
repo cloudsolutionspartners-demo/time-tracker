@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: verifying
-stopped_at: Completed 03-01-PLAN.md (date utilities, DataverseService Timesheet CRUD, useTimesheets hook)
-last_updated: "2026-03-12T11:26:46.479Z"
+stopped_at: Completed 03-02-PLAN.md (WeeklyGrid, MonthlyGrid, TimesheetPage — 32 new tests, 131 total)
+last_updated: "2026-03-12T11:36:44.267Z"
 last_activity: 2026-03-12 — Plan 02-03 complete (TimerWidget, TimeEntryForm, TimeEntryPage — 74 tests, human verified)
 progress:
   total_phases: 5
   completed_phases: 2
   total_plans: 8
-  completed_plans: 6
+  completed_plans: 7
   percent: 100
 ---
 
@@ -55,6 +55,7 @@ Progress: [██████████] 100%
 | Phase 02-core-data-entry P02 | 15 min | 2 tasks | 4 files |
 | Phase 02-core-data-entry P03 | 30 min | 2 tasks | 10 files |
 | Phase 03-timesheets-approval-workflow P01 | 4 min | 2 tasks | 6 files |
+| Phase 03-timesheets-approval-workflow P02 | 6 min | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -81,6 +82,8 @@ Recent decisions affecting current work:
 - [Phase 03-timesheets-approval-workflow]: toDateString uses local date parts not toISOString() — prevents UTC timezone shift
 - [Phase 03-timesheets-approval-workflow]: getOrCreateDraft uses query-first pattern to avoid creating duplicate Draft timesheets
 - [Phase 03-timesheets-approval-workflow]: _ownerid_value OData convention used for useTimesheets owner filter (consistent with useTimeEntries)
+- [Phase 03-timesheets-approval-workflow]: Submit button in TimesheetPage header only — passing onSubmit to WeeklyGrid caused duplicate button rendering
+- [Phase 03-timesheets-approval-workflow]: TimesheetPage filters entries client-side from useTimeEntries — hook fetches all user entries once, filtered by date range in component
 
 ### Pending Todos
 
@@ -94,6 +97,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12T11:26:46.476Z
-Stopped at: Completed 03-01-PLAN.md (date utilities, DataverseService Timesheet CRUD, useTimesheets hook)
+Last session: 2026-03-12T11:36:44.263Z
+Stopped at: Completed 03-02-PLAN.md (WeeklyGrid, MonthlyGrid, TimesheetPage — 32 new tests, 131 total)
 Resume file: None

@@ -120,7 +120,11 @@ export default function TimeEntryPage() {
                   <td>{getProjectName(entry.projectId)}</td>
                   <td>{formatHours(entry.hours)}</td>
                   <td>{entry.description ?? '—'}</td>
-                  <td>{entry.isBillable ? 'Yes' : 'No'}</td>
+                  <td>
+                    <span className={`badge-billable ${entry.isBillable ? 'badge-billable--yes' : 'badge-billable--no'}`}>
+                      {entry.isBillable ? 'Billable' : 'Non-billable'}
+                    </span>
+                  </td>
                   <td>
                     <div className="entry-actions">
                       <button

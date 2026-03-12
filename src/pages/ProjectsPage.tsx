@@ -103,7 +103,11 @@ export default function ProjectsPage() {
               <tr key={project.id}>
                 <td>{project.name}</td>
                 <td>{project.description ?? '—'}</td>
-                <td>{project.isBillable ? 'Yes' : 'No'}</td>
+                <td>
+                  <span className={`badge-billable ${project.isBillable ? 'badge-billable--yes' : 'badge-billable--no'}`}>
+                    {project.isBillable ? 'Billable' : 'Non-billable'}
+                  </span>
+                </td>
                 <td className="project-actions">
                   <button className="btn-secondary" onClick={() => openEdit(project)}>
                     Edit

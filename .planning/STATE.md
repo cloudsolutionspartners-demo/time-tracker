@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: verifying
-stopped_at: Completed 04-02-PLAN.md (DashboardPage, /dashboard route, Dashboard nav link — 152 tests)
-last_updated: "2026-03-12T14:09:17.983Z"
+stopped_at: Completed 05-01-PLAN.md (exportPdf utility, Export PDF button on TimesheetPage — 158 tests)
+last_updated: "2026-03-12T15:23:29.600Z"
 last_activity: 2026-03-12 — Plan 02-03 complete (TimerWidget, TimeEntryForm, TimeEntryPage — 74 tests, human verified)
 progress:
   total_phases: 5
   completed_phases: 4
-  total_plans: 10
-  completed_plans: 10
+  total_plans: 12
+  completed_plans: 11
   percent: 100
 ---
 
@@ -59,6 +59,7 @@ Progress: [██████████] 100%
 | Phase 03-timesheets-approval-workflow P03 | 4 min | 2 tasks | 5 files |
 | Phase 04-dashboard-reporting P01 | 8min | 2 tasks | 9 files |
 | Phase 04-dashboard-reporting P02 | 2min | 2 tasks | 4 files |
+| Phase 05-exports P01 | 5min | 2 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -94,6 +95,8 @@ Recent decisions affecting current work:
 - [Phase 04-dashboard-reporting]: ResizeObserver global stub added to test-setup.ts — required for recharts ResponsiveContainer in jsdom environment
 - [Phase 04-dashboard-reporting]: DashboardPage calls useCurrentUser() directly — consistent with ApprovalPage pattern
 - [Phase 04-dashboard-reporting]: Admin team overview aggregates by ownerId as label — no extra user lookup query for v1
+- [Phase 05-exports]: jspdf-autotable v5 d.ts incorrectly declares autoTable returns void — cast to { finalY: number } at call site
+- [Phase 05-exports]: Vitest constructor mock: use vi.fn(function(this){}) with mock.instances[0] — arrow function factory cannot be used as constructor
 
 ### Pending Todos
 
@@ -107,6 +110,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-12T14:05:35.319Z
-Stopped at: Completed 04-02-PLAN.md (DashboardPage, /dashboard route, Dashboard nav link — 152 tests)
+Last session: 2026-03-12T15:23:29.597Z
+Stopped at: Completed 05-01-PLAN.md (exportPdf utility, Export PDF button on TimesheetPage — 158 tests)
 Resume file: None

@@ -1,6 +1,6 @@
 import '@testing-library/jest-dom'
 
-global.ResizeObserver = class ResizeObserver {
+;(globalThis as typeof globalThis & { ResizeObserver: unknown }).ResizeObserver = class ResizeObserver {
   observe() {}
   unobserve() {}
   disconnect() {}

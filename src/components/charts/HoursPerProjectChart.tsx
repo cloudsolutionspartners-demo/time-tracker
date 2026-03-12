@@ -19,7 +19,7 @@ export function HoursPerProjectChart({ data }: Props) {
             <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
           ))}
         </Pie>
-        <Tooltip formatter={(v: number) => v.toFixed(1) + 'h'} />
+        <Tooltip formatter={(v) => (typeof v === 'number' ? v.toFixed(1) + 'h' : v)} />
         <Legend />
       </PieChart>
     </ResponsiveContainer>

@@ -46,7 +46,7 @@ export default function TimesheetPage() {
     return () => {
       cancelled = true
     }
-  }, [user?.id, view, currentWeekStart, getOrCreateDraft])
+  }, [user, view, currentWeekStart, getOrCreateDraft])
 
   // Export PDF handler
   function handleExport() {

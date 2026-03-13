@@ -138,3 +138,11 @@ _Note: Task 1 used TDD (RED then GREEN cycle)_
 ---
 *Phase: 05-exports*
 *Completed: 2026-03-12*
+
+## Self-Check: PASSED
+
+- `src/utils/exportPdf.ts` — FOUND
+- `src/utils/__tests__/exportPdf.test.ts` — FOUND
+- `.planning/phases/05-exports/05-01-SUMMARY.md` — FOUND
+- Commit 74a82d8 — FOUND
+- Commit 42247d5 — FOUND

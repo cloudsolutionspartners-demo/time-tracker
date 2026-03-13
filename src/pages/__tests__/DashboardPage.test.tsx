@@ -27,19 +27,19 @@ vi.mock('../../services/DataverseService', () => ({
 
 // Mock chart components to avoid recharts rendering complexity in unit tests
 vi.mock('../../components/charts/HoursPerProjectChart', () => ({
-  HoursPerProjectChart: (_props: unknown) => <div data-testid="hours-per-project" />,
+  HoursPerProjectChart: () => <div data-testid="hours-per-project" />,
 }))
 
 vi.mock('../../components/charts/TrendChart', () => ({
-  TrendChart: (_props: unknown) => <div data-testid="trend-chart" />,
+  TrendChart: () => <div data-testid="trend-chart" />,
 }))
 
 vi.mock('../../components/charts/BillableSplitChart', () => ({
-  BillableSplitChart: (_props: unknown) => <div data-testid="billable-split-chart" />,
+  BillableSplitChart: () => <div data-testid="billable-split-chart" />,
 }))
 
 vi.mock('../../components/charts/TeamOverviewChart', () => ({
-  TeamOverviewChart: (_props: unknown) => <div data-testid="team-overview-chart" />,
+  TeamOverviewChart: () => <div data-testid="team-overview-chart" />,
 }))
 
 import { useCurrentUser } from '../../hooks/useCurrentUser'

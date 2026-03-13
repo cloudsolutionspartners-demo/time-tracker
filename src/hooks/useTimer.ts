@@ -22,7 +22,9 @@ export function useTimer(user: CurrentUser | null): UseTimerResult {
   const startMsRef = useRef<number | null>(null)
   // Ref for activeEntry to access latest value in callbacks without stale closures
   const activeEntryRef = useRef<TimeEntry | null>(null)
-  activeEntryRef.current = activeEntry
+  useEffect(() => {
+    activeEntryRef.current = activeEntry
+  }, [activeEntry])
 
   // Build filter for open timers belonging to this user
   function buildOpenTimerFilter(userId: string): string {

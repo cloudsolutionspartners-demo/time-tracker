@@ -40,9 +40,7 @@ const ADMIN_OWN_TIMESHEET: Timesheet = {
 }
 
 describe('ApprovalQueue', () => {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let onApprove: (id: string) => Promise<void>
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let onReject: (id: string, reason: string) => Promise<void>
 
   beforeEach(() => {
